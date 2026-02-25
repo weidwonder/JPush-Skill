@@ -1,0 +1,4 @@
+interface:
+  display_name: "JPush 稳定架构"
+  short_description: "极光推送架构、稳定性与性能优化实践"
+  default_prompt: "请使用 $jpush-stable-architecture，基于官方文档评审并优化我的 JPush 方案。"
